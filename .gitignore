@@ -1,0 +1,34 @@
+# Environment — NEVER commit API keys
+.env
+.env.local
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Sentence transformer model cache
+.cache/
+models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs (but keep sample_data JSONs)
+*.json
+!sample_data/*.json
+
+# NOTE: .streamlit/ is NOT ignored — config.toml is needed for deployment
